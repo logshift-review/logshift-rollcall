@@ -1,0 +1,16 @@
+Review license
+
+The contents of this repository are provided only so that the reviewers, area chairs and program
+chairs of the conference can evaluate the submission they accompany.
+
+You may read, run and modify them for that purpose. You may not redistribute them, publish them or
+results obtained from them, or use them in other work, until the authors release them under an open
+license. This permission ends when the review process of the submission ends.
+
+Third-party data. The incidents in data/ are derived from five public benchmarks. Data derived from
+a benchmark remain under that benchmark's license: MIT (RCAEval, Cloud-OpsBench), CC BY-NC 4.0
+(AIOps2025), CC BY-NC-SA 4.0 (RCA100), and the terms of its repository (OpenRCA). The restrictions
+above apply to the code, the labels and the other material of the authors; they do not limit any
+right that those licenses grant.
+
+The contents are provided as is, without warranty of any kind.

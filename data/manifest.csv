@@ -1,0 +1,888 @@
+case_id,source,system,tier
+c007297bbec,AIOps2025,HipsterShop,A
+c01a66c09e4,RCA100,OpenTelemetryDemo,A
+c01c11ed57c,Cloud-OpsBench,boutique,B
+c01d832d07b,Cloud-OpsBench,boutique,B
+c02570aab56,RCAEval,Train Ticket,A
+c0294b1a37d,Cloud-OpsBench,trainticket,A
+c0295c569cb,AIOps2025,HipsterShop,B
+c03054e8e1e,Cloud-OpsBench,trainticket,A
+c039e038d81,Cloud-OpsBench,boutique,A
+c03cbda2df0,RCAEval,Sock Shop,A
+c04121ada76,AIOps2025,HipsterShop,A
+c042417a48f,RCA100,OpenTelemetryDemo,A
+c042488521a,AIOps2025,HipsterShop,B
+c047a4a690f,Cloud-OpsBench,boutique,A
+c051d705ede,Cloud-OpsBench,boutique,B
+c052d642a6d,Cloud-OpsBench,boutique,B
+c052dab2b85,AIOps2025,HipsterShop,A
+c0585e09fc2,AIOps2025,HipsterShop,A
+c05cafc6458,Cloud-OpsBench,boutique,B
+c061ac567d7,Cloud-OpsBench,trainticket,A
+c0644205760,Cloud-OpsBench,boutique,A
+c06bed18630,AIOps2025,HipsterShop,A
+c06e975bd59,Cloud-OpsBench,boutique,A
+c072e5e305b,RCA100,OpenTelemetryDemo,A
+c080613b7c8,RCAEval,Online Boutique,A
+c085e412117,Cloud-OpsBench,trainticket,A
+c0867d909ce,Cloud-OpsBench,boutique,A
+c08a701f6e2,Cloud-OpsBench,boutique,A
+c08ea4d401d,Cloud-OpsBench,trainticket,A
+c094135e3c5,Cloud-OpsBench,trainticket,A
+c09453d8742,Cloud-OpsBench,boutique,A
+c09c457efef,RCA100,OpenTelemetryDemo,A
+c09ecc3735e,Cloud-OpsBench,trainticket,A
+c0a05c786c6,Cloud-OpsBench,trainticket,A
+c0a37d59611,Cloud-OpsBench,boutique,A
+c0a458eaebb,AIOps2025,HipsterShop,A
+c0a56290818,RCAEval,Sock Shop,A
+c0a9426f118,RCA100,OpenTelemetryDemo,B
+c0aa66ff05f,RCA100,OpenTelemetryDemo,A
+c0aadf7eb54,Cloud-OpsBench,boutique,A
+c0ab2aa2348,Cloud-OpsBench,trainticket,A
+c0ad30ef630,RCAEval,Online Boutique,A
+c0aee373778,Cloud-OpsBench,boutique,A
+c0b3da3f0a3,OpenRCA,Bank,A
+c0b64417855,Cloud-OpsBench,trainticket,A
+c0b9fa5ea54,AIOps2025,HipsterShop,A
+c0bc95d670c,Cloud-OpsBench,boutique,A
+c0c14151bdf,Cloud-OpsBench,trainticket,A
+c0c2c13b8bc,Cloud-OpsBench,boutique,A
+c0cbb4c50f2,Cloud-OpsBench,boutique,A
+c0cee0855e6,Cloud-OpsBench,trainticket,A
+c0d6b09e73d,Cloud-OpsBench,boutique,A
+c0d8f1aa833,RCA100,OpenTelemetryDemo,A
+c0dacf03c3a,Cloud-OpsBench,boutique,A
+c0df8bc5683,Cloud-OpsBench,boutique,B
+c0e1fc70dab,Cloud-OpsBench,boutique,A
+c0e6b3c551f,OpenRCA,Bank,A
+c0e6fcc0a57,RCAEval,Train Ticket,A
+c0ea0aac51f,AIOps2025,HipsterShop,A
+c0ed1743945,RCAEval,Sock Shop,A
+c0ee9cbd916,OpenRCA,Bank,A
+c0f1aa50621,Cloud-OpsBench,trainticket,A
+c0f633fff7b,Cloud-OpsBench,boutique,A
+c0f65005053,Cloud-OpsBench,trainticket,A
+c10137f2c20,RCA100,OpenTelemetryDemo,A
+c101cda4094,Cloud-OpsBench,trainticket,A
+c1055d30897,RCAEval,Train Ticket,A
+c108b2bc1ef,Cloud-OpsBench,trainticket,A
+c1095ab9c46,AIOps2025,HipsterShop,A
+c10d89c42c0,RCAEval,Sock Shop,A
+c11199e925a,Cloud-OpsBench,boutique,A
+c1158b0c345,Cloud-OpsBench,boutique,A
+c11b92403df,RCAEval,Sock Shop,A
+c11dc2b238a,Cloud-OpsBench,trainticket,A
+c11dce7dcd9,Cloud-OpsBench,boutique,A
+c12deb03242,RCAEval,Sock Shop,A
+c133087f85a,RCAEval,Sock Shop,A
+c145bbeb2f3,Cloud-OpsBench,boutique,A
+c145c1e1c11,Cloud-OpsBench,trainticket,A
+c147d320375,Cloud-OpsBench,boutique,A
+c148d91e6d1,AIOps2025,HipsterShop,B
+c1525e75788,RCAEval,Train Ticket,A
+c15c1234b5b,RCA100,OpenTelemetryDemo,B
+c15da00eb3f,OpenRCA,Bank,A
+c16e6d2bae4,Cloud-OpsBench,boutique,A
+c1717e79470,AIOps2025,HipsterShop,B
+c173282cbf9,RCAEval,Online Boutique,A
+c174fac9073,Cloud-OpsBench,boutique,A
+c17b552ea51,Cloud-OpsBench,boutique,A
+c181a761296,Cloud-OpsBench,trainticket,A
+c18270e6f1d,Cloud-OpsBench,boutique,A
+c1864079759,Cloud-OpsBench,boutique,A
+c1868056ce0,OpenRCA,Bank,A
+c18bcebaeef,Cloud-OpsBench,boutique,A
+c18f809b82e,AIOps2025,HipsterShop,B
+c195b307390,RCAEval,Train Ticket,A
+c19df843579,AIOps2025,HipsterShop,A
+c1abbc27984,Cloud-OpsBench,trainticket,A
+c1acbb26978,Cloud-OpsBench,trainticket,A
+c1c2d126e63,Cloud-OpsBench,boutique,A
+c1c7bf5b0c4,AIOps2025,HipsterShop,A
+c1cbfea1942,Cloud-OpsBench,trainticket,A
+c1cc0a7516a,Cloud-OpsBench,boutique,B
+c1cd1991616,Cloud-OpsBench,boutique,A
+c1d0415f824,Cloud-OpsBench,trainticket,A
+c1d69dfcf90,Cloud-OpsBench,trainticket,A
+c1d7fe5a2c7,AIOps2025,HipsterShop,A
+c1db8f08b42,Cloud-OpsBench,trainticket,A
+c1dd0df38ed,Cloud-OpsBench,boutique,A
+c1ddc7d57dd,RCAEval,Sock Shop,A
+c1e0faf2033,Cloud-OpsBench,boutique,A
+c1e183ba341,RCAEval,Train Ticket,A
+c1e1e416917,Cloud-OpsBench,boutique,A
+c1e78b23069,RCAEval,Sock Shop,A
+c1ead527c4e,RCA100,OpenTelemetryDemo,A
+c1edefe7533,Cloud-OpsBench,boutique,A
+c1f093ce7c1,Cloud-OpsBench,boutique,A
+c1f5a3f1fd2,Cloud-OpsBench,trainticket,A
+c1f5eb5d960,Cloud-OpsBench,boutique,A
+c1f89700941,Cloud-OpsBench,trainticket,A
+c1fbb279ba6,AIOps2025,HipsterShop,A
+c1fc57f9e5c,Cloud-OpsBench,boutique,A
+c20011b0694,Cloud-OpsBench,trainticket,A
+c2030d1b1fc,Cloud-OpsBench,boutique,A
+c20617ed7d4,Cloud-OpsBench,boutique,A
+c2070fda081,Cloud-OpsBench,trainticket,A
+c20774b4a69,Cloud-OpsBench,boutique,A
+c211967fb28,Cloud-OpsBench,boutique,A
+c212b1128ed,Cloud-OpsBench,trainticket,A
+c218b9cc3f3,Cloud-OpsBench,boutique,A
+c219ac2c907,RCAEval,Online Boutique,A
+c21db92ec7f,RCAEval,Sock Shop,A
+c21fa4a9886,Cloud-OpsBench,boutique,A
+c2209ad448b,Cloud-OpsBench,boutique,A
+c2280c37e52,Cloud-OpsBench,boutique,A
+c22dae70364,Cloud-OpsBench,trainticket,A
+c2324c63dc3,Cloud-OpsBench,boutique,B
+c232a71deb5,Cloud-OpsBench,boutique,A
+c23cdcc2793,Cloud-OpsBench,boutique,B
+c242364bd0a,Cloud-OpsBench,boutique,B
+c249535d685,Cloud-OpsBench,boutique,A
+c25f034b873,Cloud-OpsBench,boutique,A
+c26342c13ab,Cloud-OpsBench,boutique,A
+c2645e56092,RCAEval,Sock Shop,A
+c2645f5af2e,Cloud-OpsBench,boutique,A
+c269be095c4,AIOps2025,HipsterShop,B
+c26bd345a7c,Cloud-OpsBench,boutique,B
+c26c5d7c991,Cloud-OpsBench,trainticket,A
+c26d5fcaaae,AIOps2025,HipsterShop,A
+c26e134f2c0,Cloud-OpsBench,boutique,B
+c2825cb77dc,Cloud-OpsBench,boutique,A
+c28330dfd6b,RCA100,OpenTelemetryDemo,A
+c2849dcbe11,Cloud-OpsBench,boutique,B
+c288a5d3aa9,RCA100,OpenTelemetryDemo,A
+c28a38dc6f8,RCAEval,Online Boutique,A
+c2952535b44,OpenRCA,Market-cloudbed-1,A
+c296028ab62,Cloud-OpsBench,boutique,A
+c296251e1d1,RCAEval,Sock Shop,A
+c29729ae35b,AIOps2025,HipsterShop,A
+c29b6c7067e,Cloud-OpsBench,boutique,A
+c2a0aa47c8e,Cloud-OpsBench,boutique,A
+c2a1be357c1,Cloud-OpsBench,trainticket,A
+c2a33e32b65,RCAEval,Sock Shop,A
+c2a4c2a602f,AIOps2025,HipsterShop,A
+c2a69228abd,AIOps2025,HipsterShop,A
+c2aba36a903,Cloud-OpsBench,boutique,B
+c2abb4239de,RCA100,OpenTelemetryDemo,B
+c2afa91eec2,Cloud-OpsBench,boutique,A
+c2bb4a16018,Cloud-OpsBench,boutique,A
+c2ce6616ce9,Cloud-OpsBench,boutique,A
+c2d46cd709a,Cloud-OpsBench,trainticket,A
+c2dcd71f063,AIOps2025,HipsterShop,A
+c2dd2490e0c,Cloud-OpsBench,boutique,A
+c2e010d76ac,RCAEval,Sock Shop,A
+c2ec874ac67,Cloud-OpsBench,boutique,A
+c2eecec8427,Cloud-OpsBench,boutique,A
+c2f10d789b7,RCAEval,Train Ticket,A
+c2f2d53a7c8,Cloud-OpsBench,boutique,A
+c2f527c9200,Cloud-OpsBench,boutique,A
+c2f840cc2c2,OpenRCA,Market-cloudbed-2,A
+c2f87b06d2d,AIOps2025,HipsterShop,A
+c2f95a94af3,Cloud-OpsBench,trainticket,A
+c2fb63f0358,RCA100,OpenTelemetryDemo,A
+c2fee93bc03,Cloud-OpsBench,boutique,A
+c30223a8aef,AIOps2025,HipsterShop,A
+c304027a836,Cloud-OpsBench,trainticket,A
+c30ecf7ba75,Cloud-OpsBench,boutique,A
+c3121046d3e,Cloud-OpsBench,trainticket,A
+c31bed4501e,Cloud-OpsBench,trainticket,A
+c323b1841aa,Cloud-OpsBench,boutique,A
+c325c9636f9,Cloud-OpsBench,boutique,A
+c33182ead9f,OpenRCA,Market-cloudbed-2,A
+c333e14b11c,AIOps2025,HipsterShop,A
+c33ac8637b7,RCAEval,Sock Shop,A
+c33adfc94d7,Cloud-OpsBench,trainticket,A
+c33b977fec7,Cloud-OpsBench,boutique,A
+c33bdea2dbf,Cloud-OpsBench,boutique,A
+c3435ced780,Cloud-OpsBench,trainticket,A
+c347f632126,AIOps2025,HipsterShop,A
+c349eb098d9,RCAEval,Sock Shop,A
+c3570d81e80,RCA100,OpenTelemetryDemo,A
+c3601c6dd5d,Cloud-OpsBench,trainticket,A
+c365885d75a,RCA100,OpenTelemetryDemo,A
+c36dd61c342,Cloud-OpsBench,trainticket,A
+c36fc0afa5e,Cloud-OpsBench,boutique,A
+c3795aebb5c,Cloud-OpsBench,boutique,A
+c3838716fda,Cloud-OpsBench,boutique,A
+c38666995b5,Cloud-OpsBench,boutique,A
+c38a604fa4b,Cloud-OpsBench,trainticket,A
+c38aec88a77,RCAEval,Sock Shop,A
+c38e2e03f57,Cloud-OpsBench,boutique,A
+c394a05426e,Cloud-OpsBench,boutique,A
+c3a16a89182,Cloud-OpsBench,boutique,A
+c3a566e3546,Cloud-OpsBench,trainticket,A
+c3a67ccd099,Cloud-OpsBench,boutique,A
+c3a7aa37ea6,RCAEval,Train Ticket,A
+c3b3117ee3d,Cloud-OpsBench,boutique,A
+c3b41a8141a,Cloud-OpsBench,boutique,A
+c3c17d45ac7,Cloud-OpsBench,boutique,A
+c3c75d5db26,AIOps2025,HipsterShop,A
+c3ced783d39,AIOps2025,HipsterShop,A
+c3cfa959cfd,Cloud-OpsBench,trainticket,A
+c3d7c89d70a,RCAEval,Online Boutique,A
+c3e249e4dba,RCAEval,Sock Shop,A
+c3e5da95d25,AIOps2025,HipsterShop,A
+c3edfb284b2,RCAEval,Online Boutique,A
+c3f6904e052,Cloud-OpsBench,boutique,A
+c3f9dc99e60,Cloud-OpsBench,trainticket,A
+c402fecd475,Cloud-OpsBench,trainticket,A
+c40856c4b2d,AIOps2025,HipsterShop,A
+c409b1f7786,RCAEval,Train Ticket,A
+c40a7607132,Cloud-OpsBench,boutique,A
+c40b64eb9b8,Cloud-OpsBench,trainticket,A
+c410d3c8e41,Cloud-OpsBench,boutique,A
+c4194ad5ec8,Cloud-OpsBench,trainticket,A
+c41fbcd23a6,Cloud-OpsBench,boutique,A
+c4261c64acd,RCA100,OpenTelemetryDemo,A
+c42ae26d23d,Cloud-OpsBench,boutique,A
+c430c9220ef,Cloud-OpsBench,trainticket,A
+c431a46eeb3,AIOps2025,HipsterShop,A
+c431a498a37,Cloud-OpsBench,boutique,B
+c43552dec24,Cloud-OpsBench,trainticket,A
+c435700a215,Cloud-OpsBench,boutique,A
+c439bb9be2e,Cloud-OpsBench,trainticket,A
+c44106b83c7,Cloud-OpsBench,boutique,A
+c443242cff0,Cloud-OpsBench,trainticket,A
+c4491e7ac24,Cloud-OpsBench,boutique,B
+c449a21839f,Cloud-OpsBench,boutique,A
+c44ee42384e,RCAEval,Train Ticket,A
+c44f82810f9,AIOps2025,HipsterShop,B
+c459fd1a3d2,OpenRCA,Bank,A
+c45d257f288,AIOps2025,HipsterShop,A
+c4604ffba6a,Cloud-OpsBench,boutique,B
+c4610d2d2d4,Cloud-OpsBench,trainticket,A
+c466de8057f,AIOps2025,HipsterShop,A
+c4692c6809c,Cloud-OpsBench,boutique,A
+c46e388212e,Cloud-OpsBench,boutique,A
+c47294aa1e5,Cloud-OpsBench,trainticket,A
+c47870773b6,Cloud-OpsBench,boutique,A
+c482bcf6c6c,Cloud-OpsBench,boutique,A
+c48800a4e41,AIOps2025,HipsterShop,B
+c4910a7f7fc,Cloud-OpsBench,boutique,A
+c49d08001d8,OpenRCA,Market-cloudbed-2,A
+c4a097ec589,AIOps2025,HipsterShop,B
+c4a30c8ae57,RCA100,OpenTelemetryDemo,A
+c4a60146d53,Cloud-OpsBench,boutique,A
+c4b90463dd8,Cloud-OpsBench,boutique,A
+c4bad29cbb9,Cloud-OpsBench,boutique,A
+c4bb83e80db,Cloud-OpsBench,boutique,A
+c4bfd72266d,OpenRCA,Market-cloudbed-1,A
+c4c182ba873,AIOps2025,HipsterShop,A
+c4c6cbf3757,RCAEval,Sock Shop,A
+c4ce70ecc68,Cloud-OpsBench,trainticket,A
+c4cf66931f0,Cloud-OpsBench,trainticket,A
+c4d005700ba,Cloud-OpsBench,boutique,A
+c4d1181bdaa,OpenRCA,Market-cloudbed-2,A
+c4d4e8ab408,Cloud-OpsBench,trainticket,A
+c4d5317678a,Cloud-OpsBench,trainticket,A
+c4d8b3e71f0,RCAEval,Sock Shop,A
+c4dd918cf33,AIOps2025,HipsterShop,A
+c4e2e8d5f9a,Cloud-OpsBench,boutique,A
+c4e4057a00c,AIOps2025,HipsterShop,B
+c4e897d49d5,AIOps2025,HipsterShop,A
+c4eed4643f2,Cloud-OpsBench,trainticket,A
+c4f1ed4b9f9,Cloud-OpsBench,boutique,A
+c4f4bf5efdf,RCA100,OpenTelemetryDemo,A
+c4f7f7e0d65,Cloud-OpsBench,boutique,A
+c4fcad6dae7,Cloud-OpsBench,boutique,A
+c50166fecfb,AIOps2025,HipsterShop,A
+c508ae48d1c,Cloud-OpsBench,boutique,A
+c508c8164da,Cloud-OpsBench,boutique,A
+c510bdf6aec,AIOps2025,HipsterShop,A
+c516d40e99b,Cloud-OpsBench,boutique,A
+c518abe0c41,Cloud-OpsBench,boutique,A
+c51a6dc0adc,Cloud-OpsBench,boutique,A
+c51b3ac3a08,Cloud-OpsBench,boutique,A
+c522db29e8c,Cloud-OpsBench,boutique,A
+c52c61fb60b,RCAEval,Train Ticket,A
+c52c688b4f0,Cloud-OpsBench,boutique,A
+c5408eefc87,Cloud-OpsBench,boutique,B
+c545f5ba858,RCAEval,Sock Shop,A
+c547fbeca7f,OpenRCA,Market-cloudbed-2,A
+c5494a01b3f,Cloud-OpsBench,boutique,A
+c5582a77b9a,Cloud-OpsBench,boutique,A
+c55b1c5453c,Cloud-OpsBench,boutique,B
+c55c8091401,Cloud-OpsBench,boutique,A
+c55e1d8980b,AIOps2025,HipsterShop,A
+c56c6b2db0a,Cloud-OpsBench,trainticket,A
+c56dc9ae31b,AIOps2025,HipsterShop,A
+c57016ec6f5,Cloud-OpsBench,trainticket,A
+c574f812288,RCAEval,Sock Shop,A
+c5762d3c49b,Cloud-OpsBench,boutique,A
+c5790f4dd29,RCA100,OpenTelemetryDemo,A
+c57ec6cd4f6,Cloud-OpsBench,boutique,A
+c57f08983c7,OpenRCA,Market-cloudbed-1,A
+c58122063bc,Cloud-OpsBench,boutique,A
+c584792e023,OpenRCA,Bank,A
+c585ee9a821,Cloud-OpsBench,trainticket,A
+c587b659146,RCAEval,Online Boutique,A
+c59e51d045a,RCAEval,Online Boutique,A
+c59e9f7ac7b,Cloud-OpsBench,boutique,A
+c59f7d2340e,RCAEval,Online Boutique,A
+c5a0ce044a5,Cloud-OpsBench,trainticket,A
+c5a2fd7fe5e,Cloud-OpsBench,boutique,A
+c5a83bf8b3f,Cloud-OpsBench,boutique,B
+c5aee40b04f,Cloud-OpsBench,boutique,A
+c5b114cad62,Cloud-OpsBench,boutique,A
+c5b4bac30c2,Cloud-OpsBench,trainticket,A
+c5b5a28d141,Cloud-OpsBench,trainticket,A
+c5ba38cf6a5,AIOps2025,HipsterShop,A
+c5ba5b9c55c,Cloud-OpsBench,boutique,A
+c5bc39c329e,Cloud-OpsBench,boutique,A
+c5bd94476bc,RCAEval,Online Boutique,A
+c5c30e91ef7,Cloud-OpsBench,trainticket,A
+c5c38e87f25,AIOps2025,HipsterShop,A
+c5c4fde8e90,Cloud-OpsBench,boutique,A
+c5c6c362932,RCA100,OpenTelemetryDemo,A
+c5c86604519,OpenRCA,Bank,A
+c5ca55aa89b,OpenRCA,Market-cloudbed-2,A
+c5cd75fa899,RCAEval,Sock Shop,A
+c5cedd90442,Cloud-OpsBench,trainticket,A
+c5d072016ce,Cloud-OpsBench,boutique,A
+c5d81023c33,RCAEval,Sock Shop,A
+c5dff282532,Cloud-OpsBench,trainticket,A
+c5e78ae6ed2,Cloud-OpsBench,boutique,A
+c5f02071c68,Cloud-OpsBench,boutique,B
+c5f6d19affd,Cloud-OpsBench,boutique,A
+c5f7c0e0efe,Cloud-OpsBench,boutique,A
+c5fa778e1d6,RCAEval,Online Boutique,A
+c5fb103f460,Cloud-OpsBench,boutique,A
+c5fbe19fe37,Cloud-OpsBench,boutique,B
+c5fcbcce172,Cloud-OpsBench,trainticket,A
+c6098d86b76,Cloud-OpsBench,boutique,B
+c60f3ddad6b,RCAEval,Sock Shop,A
+c6120230f80,Cloud-OpsBench,trainticket,A
+c61639e9b02,Cloud-OpsBench,boutique,B
+c625ceda270,Cloud-OpsBench,trainticket,A
+c62915011de,AIOps2025,HipsterShop,A
+c62b3112eb7,AIOps2025,HipsterShop,A
+c62d7f7f9c1,Cloud-OpsBench,boutique,A
+c63c918ba10,Cloud-OpsBench,trainticket,A
+c63cafe17bb,Cloud-OpsBench,boutique,A
+c649956e536,Cloud-OpsBench,boutique,A
+c65046fd7d3,AIOps2025,HipsterShop,A
+c659c96958b,Cloud-OpsBench,boutique,A
+c66725f9f09,Cloud-OpsBench,trainticket,A
+c675f4766b8,Cloud-OpsBench,boutique,A
+c67831cf606,AIOps2025,HipsterShop,B
+c67c9ca9e6e,RCAEval,Online Boutique,A
+c680b6daeb1,RCAEval,Sock Shop,A
+c686473083d,Cloud-OpsBench,trainticket,A
+c688281cf1e,AIOps2025,HipsterShop,B
+c6891ae9b2e,Cloud-OpsBench,boutique,A
+c68922821ca,AIOps2025,HipsterShop,B
+c68be31e581,Cloud-OpsBench,trainticket,A
+c68e2b83e0a,Cloud-OpsBench,boutique,A
+c6945fd34f5,Cloud-OpsBench,trainticket,A
+c695eca7582,AIOps2025,HipsterShop,A
+c696c40ea73,RCA100,OpenTelemetryDemo,A
+c69b93d60ef,Cloud-OpsBench,trainticket,A
+c6a167df2cf,AIOps2025,HipsterShop,B
+c6a3117ef11,Cloud-OpsBench,boutique,B
+c6a731ad6e7,Cloud-OpsBench,trainticket,A
+c6ab2df33bd,AIOps2025,HipsterShop,B
+c6acb0e2443,AIOps2025,HipsterShop,B
+c6b27a93e5e,Cloud-OpsBench,boutique,B
+c6b41dba0c9,AIOps2025,HipsterShop,A
+c6b55c7505f,AIOps2025,HipsterShop,A
+c6b64191538,Cloud-OpsBench,trainticket,A
+c6bb6e99dec,Cloud-OpsBench,boutique,A
+c6bc4bcd96d,Cloud-OpsBench,boutique,A
+c6c3276361e,Cloud-OpsBench,trainticket,A
+c6c5f27080d,OpenRCA,Market-cloudbed-2,A
+c6d3dae152d,Cloud-OpsBench,boutique,A
+c6dad483630,Cloud-OpsBench,boutique,A
+c6ddacb6f7a,Cloud-OpsBench,boutique,B
+c6deb17abf7,AIOps2025,HipsterShop,A
+c6dfb838960,AIOps2025,HipsterShop,A
+c6e20a08fa1,Cloud-OpsBench,trainticket,A
+c6eedf49e1e,Cloud-OpsBench,boutique,B
+c6f0e859c7f,Cloud-OpsBench,boutique,A
+c6f97df561d,Cloud-OpsBench,boutique,A
+c6fddbb8661,Cloud-OpsBench,boutique,A
+c70f7d2a755,Cloud-OpsBench,boutique,B
+c716343d1d8,Cloud-OpsBench,boutique,B
+c71dd9f8700,Cloud-OpsBench,boutique,A
+c72538d2854,RCA100,OpenTelemetryDemo,A
+c727e4e8dbc,Cloud-OpsBench,boutique,A
+c728fe08145,Cloud-OpsBench,trainticket,A
+c733506c257,RCAEval,Sock Shop,A
+c73dcdff529,AIOps2025,HipsterShop,A
+c74bedec7df,Cloud-OpsBench,boutique,A
+c74f2d201dc,AIOps2025,HipsterShop,A
+c751fe23e70,Cloud-OpsBench,boutique,B
+c7535652e7b,Cloud-OpsBench,trainticket,A
+c753d9b80c4,Cloud-OpsBench,trainticket,A
+c7575eac8b3,Cloud-OpsBench,boutique,A
+c757cd06159,AIOps2025,HipsterShop,B
+c75a19f5a9a,Cloud-OpsBench,boutique,A
+c75effe8859,Cloud-OpsBench,boutique,A
+c75fb7b9c44,Cloud-OpsBench,boutique,A
+c761c1f0b07,Cloud-OpsBench,boutique,A
+c769bc58a5e,RCAEval,Online Boutique,A
+c773cf6edba,Cloud-OpsBench,trainticket,A
+c7752cec9e3,Cloud-OpsBench,trainticket,A
+c7796873879,Cloud-OpsBench,boutique,B
+c77fc424880,Cloud-OpsBench,boutique,A
+c78bbb8532b,OpenRCA,Bank,A
+c78c0266066,RCA100,OpenTelemetryDemo,B
+c795602706c,Cloud-OpsBench,boutique,B
+c79cfbc08c9,Cloud-OpsBench,boutique,A
+c7a4ababc8d,RCAEval,Online Boutique,A
+c7ab262c2a3,Cloud-OpsBench,boutique,B
+c7ad4415493,Cloud-OpsBench,boutique,A
+c7bb21e6d7c,RCAEval,Online Boutique,A
+c7bc263789c,AIOps2025,HipsterShop,B
+c7be5f6cef6,RCAEval,Online Boutique,A
+c7c0bb0fc57,Cloud-OpsBench,boutique,A
+c7c6e8f5c88,Cloud-OpsBench,boutique,A
+c7c976932a8,Cloud-OpsBench,trainticket,B
+c7cea1d2b06,Cloud-OpsBench,boutique,A
+c7d008f39c9,Cloud-OpsBench,boutique,B
+c7d335b6aa9,Cloud-OpsBench,trainticket,A
+c7d86a363a6,Cloud-OpsBench,boutique,A
+c7dabe596b0,Cloud-OpsBench,boutique,A
+c7daf78839b,Cloud-OpsBench,trainticket,A
+c7dca6a58e7,Cloud-OpsBench,trainticket,A
+c7e4a803481,AIOps2025,HipsterShop,A
+c7e7978829b,AIOps2025,HipsterShop,A
+c7e9f39e7d4,Cloud-OpsBench,boutique,A
+c7f6db844fd,Cloud-OpsBench,boutique,A
+c80752dd8df,Cloud-OpsBench,trainticket,A
+c80bc9b4e39,AIOps2025,HipsterShop,A
+c80c03c6e87,RCA100,OpenTelemetryDemo,A
+c80d3337db1,Cloud-OpsBench,boutique,A
+c817de58070,Cloud-OpsBench,boutique,B
+c81c8e730fb,RCAEval,Sock Shop,A
+c81d380913d,Cloud-OpsBench,trainticket,A
+c81edf99dbd,Cloud-OpsBench,boutique,A
+c822eb30001,RCA100,OpenTelemetryDemo,A
+c82390dacef,AIOps2025,HipsterShop,A
+c827913917f,RCAEval,Train Ticket,A
+c8380a97e2b,Cloud-OpsBench,boutique,A
+c839a736f9d,Cloud-OpsBench,boutique,A
+c83c1391455,Cloud-OpsBench,boutique,A
+c83ea2a5bc3,Cloud-OpsBench,trainticket,A
+c84ba23d384,RCAEval,Sock Shop,A
+c85767e72db,AIOps2025,HipsterShop,A
+c858bd3d2eb,Cloud-OpsBench,boutique,A
+c8643ecfa85,RCA100,OpenTelemetryDemo,A
+c86747d8fc2,Cloud-OpsBench,boutique,A
+c869c42962b,OpenRCA,Market-cloudbed-2,A
+c872ef4a097,OpenRCA,Market-cloudbed-2,A
+c8746a1c293,Cloud-OpsBench,boutique,B
+c8758f94cbb,Cloud-OpsBench,boutique,A
+c878b72758a,Cloud-OpsBench,boutique,A
+c87c28f4cbe,Cloud-OpsBench,boutique,B
+c87c9d83ce3,AIOps2025,HipsterShop,A
+c880e1169a3,Cloud-OpsBench,boutique,A
+c884053ae7c,RCAEval,Train Ticket,A
+c8847fc8acf,Cloud-OpsBench,boutique,A
+c8858b955d6,Cloud-OpsBench,trainticket,B
+c889da32743,OpenRCA,Market-cloudbed-2,A
+c88bdd4de20,Cloud-OpsBench,boutique,A
+c88d2397f86,Cloud-OpsBench,boutique,A
+c88f2566dd5,Cloud-OpsBench,boutique,A
+c894747e4d6,OpenRCA,Market-cloudbed-1,A
+c896a9961ac,Cloud-OpsBench,boutique,A
+c8a5d46a9a5,AIOps2025,HipsterShop,A
+c8a67aa80e3,Cloud-OpsBench,trainticket,B
+c8ab5d94ab9,Cloud-OpsBench,boutique,A
+c8acb96688f,Cloud-OpsBench,boutique,A
+c8af1c20573,Cloud-OpsBench,boutique,B
+c8b3778cd5b,RCA100,OpenTelemetryDemo,A
+c8b42864c0b,RCA100,OpenTelemetryDemo,A
+c8b6218d350,RCA100,OpenTelemetryDemo,A
+c8c1e91b029,Cloud-OpsBench,boutique,A
+c8d0567a7c3,Cloud-OpsBench,boutique,A
+c8db10b85c3,Cloud-OpsBench,boutique,A
+c8e67553eb7,AIOps2025,HipsterShop,B
+c8ea41c77d2,RCA100,OpenTelemetryDemo,A
+c8f814420b7,Cloud-OpsBench,boutique,A
+c8f99552472,Cloud-OpsBench,boutique,A
+c8f9b59f476,Cloud-OpsBench,boutique,B
+c8f9c5a3aff,Cloud-OpsBench,trainticket,A
+c8fdc915e3e,Cloud-OpsBench,trainticket,A
+c8ff653d55f,Cloud-OpsBench,trainticket,A
+c901068cc09,Cloud-OpsBench,boutique,A
+c901cb5e334,RCAEval,Train Ticket,A
+c90919a92c1,Cloud-OpsBench,boutique,A
+c90af31e39a,OpenRCA,Market-cloudbed-1,A
+c90e55eeace,AIOps2025,HipsterShop,A
+c911d51dca0,Cloud-OpsBench,trainticket,A
+c91323899bd,RCAEval,Online Boutique,A
+c9145c2c92a,Cloud-OpsBench,trainticket,A
+c922b3cf21a,Cloud-OpsBench,boutique,A
+c93bee15062,Cloud-OpsBench,boutique,A
+c949ba167a9,AIOps2025,HipsterShop,B
+c94c0c17705,RCAEval,Train Ticket,A
+c9547595079,Cloud-OpsBench,boutique,A
+c9597ec01a5,Cloud-OpsBench,trainticket,A
+c95b979fa9b,RCAEval,Online Boutique,A
+c96257910bf,Cloud-OpsBench,boutique,A
+c96999a2bf0,Cloud-OpsBench,boutique,A
+c96b99248e2,Cloud-OpsBench,boutique,A
+c96f9466faa,RCA100,OpenTelemetryDemo,A
+c97f3b86cfa,RCA100,OpenTelemetryDemo,A
+c9819703f62,Cloud-OpsBench,boutique,A
+c982fadfa01,RCAEval,Train Ticket,A
+c994b28f812,RCAEval,Sock Shop,A
+c995a656bc9,Cloud-OpsBench,boutique,A
+c9979ae90be,RCAEval,Train Ticket,A
+c99a911e985,Cloud-OpsBench,boutique,A
+c99f1d33831,Cloud-OpsBench,boutique,B
+c9a3410bad9,RCAEval,Online Boutique,A
+c9ab87e342f,Cloud-OpsBench,trainticket,A
+c9ad6679365,Cloud-OpsBench,trainticket,A
+c9ad9dbd9fe,Cloud-OpsBench,boutique,A
+c9af1cebbaa,AIOps2025,HipsterShop,A
+c9b3e1cc658,Cloud-OpsBench,boutique,A
+c9be46f453f,AIOps2025,HipsterShop,A
+c9cff1899e3,Cloud-OpsBench,boutique,B
+c9d8004159f,AIOps2025,HipsterShop,A
+c9d9a4a2480,AIOps2025,HipsterShop,A
+c9da0ef7736,Cloud-OpsBench,trainticket,A
+c9db8c000f7,AIOps2025,HipsterShop,A
+c9e011ce021,RCAEval,Sock Shop,A
+c9ed96eff86,Cloud-OpsBench,boutique,A
+c9edf8e8980,Cloud-OpsBench,trainticket,A
+c9fe86e71c8,Cloud-OpsBench,boutique,A
+ca0b74d52de,RCAEval,Sock Shop,A
+ca0c14e0a4f,Cloud-OpsBench,trainticket,A
+ca1115287fd,Cloud-OpsBench,boutique,A
+ca14815258e,Cloud-OpsBench,boutique,A
+ca2aa306441,Cloud-OpsBench,boutique,A
+ca3083a544b,Cloud-OpsBench,trainticket,A
+ca3a3f83a8a,Cloud-OpsBench,boutique,A
+ca3e37b3bb3,Cloud-OpsBench,trainticket,A
+ca400d33615,Cloud-OpsBench,boutique,B
+ca4380376f4,Cloud-OpsBench,boutique,B
+ca498a86356,Cloud-OpsBench,boutique,B
+ca4a812f8af,AIOps2025,HipsterShop,B
+ca582f62adc,Cloud-OpsBench,boutique,A
+ca5b95777a3,Cloud-OpsBench,boutique,A
+ca64e164122,Cloud-OpsBench,trainticket,A
+ca700a136b2,Cloud-OpsBench,boutique,A
+ca77ba33a33,Cloud-OpsBench,trainticket,A
+ca7e827f7da,AIOps2025,HipsterShop,B
+ca7f5cd1cad,Cloud-OpsBench,trainticket,A
+ca831f09f39,Cloud-OpsBench,trainticket,A
+ca9083075a1,Cloud-OpsBench,boutique,A
+ca9335fb2ba,Cloud-OpsBench,trainticket,A
+ca967c5ab4b,Cloud-OpsBench,trainticket,A
+ca9a099d276,RCAEval,Online Boutique,A
+ca9a7fad634,RCAEval,Train Ticket,A
+ca9b7c8d998,Cloud-OpsBench,boutique,A
+ca9e7ba40fa,RCAEval,Train Ticket,A
+caa01434051,RCA100,OpenTelemetryDemo,B
+caa600221bc,Cloud-OpsBench,trainticket,A
+caa6e6704ca,Cloud-OpsBench,trainticket,A
+caa7912e14f,Cloud-OpsBench,boutique,A
+caa916f9c79,RCA100,OpenTelemetryDemo,A
+caaeed23759,Cloud-OpsBench,boutique,A
+cab167a8c7a,AIOps2025,HipsterShop,A
+cab1af6c2ad,RCAEval,Online Boutique,A
+cab288f38eb,Cloud-OpsBench,trainticket,A
+cab41077b37,RCA100,OpenTelemetryDemo,A
+cab69f48133,AIOps2025,HipsterShop,A
+cabcbc44155,RCA100,OpenTelemetryDemo,A
+cabd4d32f48,Cloud-OpsBench,boutique,B
+cabd5a9f1d8,Cloud-OpsBench,trainticket,A
+cac505a69ce,AIOps2025,HipsterShop,A
+cac7324a8e3,RCA100,OpenTelemetryDemo,A
+cacea7872e6,RCAEval,Sock Shop,A
+caddc3e6349,Cloud-OpsBench,trainticket,A
+cae00e41e04,Cloud-OpsBench,boutique,A
+cae265a9720,Cloud-OpsBench,boutique,A
+cae541a9ae5,Cloud-OpsBench,boutique,A
+caeeee378db,Cloud-OpsBench,trainticket,A
+caf496900c8,Cloud-OpsBench,boutique,A
+caf75e059d7,Cloud-OpsBench,boutique,A
+caf86468f30,Cloud-OpsBench,boutique,A
+cafc47f4515,Cloud-OpsBench,trainticket,A
+cb0d6a6426c,RCAEval,Sock Shop,A
+cb1ab1490a4,Cloud-OpsBench,trainticket,A
+cb1c3cc0c1b,RCA100,OpenTelemetryDemo,A
+cb2f684d23d,Cloud-OpsBench,boutique,A
+cb35113b11b,RCAEval,Online Boutique,A
+cb3c9417b14,Cloud-OpsBench,boutique,A
+cb3f3c5fe73,AIOps2025,HipsterShop,A
+cb415e4df5a,Cloud-OpsBench,trainticket,A
+cb4ae16adab,Cloud-OpsBench,boutique,A
+cb4c0715174,Cloud-OpsBench,boutique,B
+cb4e274952e,Cloud-OpsBench,boutique,A
+cb50bccc792,AIOps2025,HipsterShop,A
+cb50cab955d,Cloud-OpsBench,boutique,A
+cb58566a13b,Cloud-OpsBench,trainticket,A
+cb615842773,Cloud-OpsBench,trainticket,A
+cb6ad60cc92,Cloud-OpsBench,trainticket,A
+cb6aeeed498,Cloud-OpsBench,boutique,A
+cb6eb842445,AIOps2025,HipsterShop,B
+cb737a9bb62,RCAEval,Train Ticket,A
+cb7bd13efb0,RCA100,OpenTelemetryDemo,A
+cb7e15d4cf6,RCA100,OpenTelemetryDemo,B
+cb7eaf6bd3b,Cloud-OpsBench,trainticket,A
+cb809d55974,Cloud-OpsBench,trainticket,A
+cb80e083ca6,RCAEval,Sock Shop,A
+cb8985f08a8,Cloud-OpsBench,boutique,A
+cb8e9588b95,Cloud-OpsBench,trainticket,A
+cb94651138c,RCAEval,Online Boutique,A
+cb9a70a866f,RCA100,OpenTelemetryDemo,A
+cb9ba5bb64c,Cloud-OpsBench,boutique,A
+cb9dc6fc4fe,AIOps2025,HipsterShop,A
+cba76b34bf9,Cloud-OpsBench,trainticket,A
+cba858b569a,AIOps2025,HipsterShop,A
+cbac38bac8e,Cloud-OpsBench,trainticket,A
+cbad6f5a70b,OpenRCA,Bank,A
+cbb44cbe06e,AIOps2025,HipsterShop,A
+cbb93359257,AIOps2025,HipsterShop,B
+cbbcba1cd09,Cloud-OpsBench,boutique,A
+cbbccbb6b75,Cloud-OpsBench,boutique,A
+cbc0fc9166d,Cloud-OpsBench,boutique,B
+cbc9d3bde8d,Cloud-OpsBench,boutique,A
+cbcd372a73f,Cloud-OpsBench,boutique,A
+cbd1ae51143,Cloud-OpsBench,trainticket,A
+cbd3ff89023,Cloud-OpsBench,trainticket,A
+cbd741bdf9f,Cloud-OpsBench,trainticket,A
+cbd750bdbb0,AIOps2025,HipsterShop,B
+cbdd57f0ab0,Cloud-OpsBench,boutique,A
+cbe2ec0fbd7,RCA100,OpenTelemetryDemo,A
+cbe463d67f3,Cloud-OpsBench,trainticket,A
+cbe4dd1c2ed,Cloud-OpsBench,trainticket,A
+cbfb15eb01b,RCA100,OpenTelemetryDemo,A
+cbfd5717859,Cloud-OpsBench,boutique,A
+cbfd5fe3082,Cloud-OpsBench,boutique,B
+cbff964646b,Cloud-OpsBench,boutique,A
+cc0175a2903,AIOps2025,HipsterShop,B
+cc022eda52d,Cloud-OpsBench,boutique,A
+cc0337873d0,Cloud-OpsBench,boutique,B
+cc072f5933d,Cloud-OpsBench,boutique,A
+cc0b7139659,Cloud-OpsBench,boutique,B
+cc11b5979fb,Cloud-OpsBench,trainticket,A
+cc1b68dc82a,AIOps2025,HipsterShop,A
+cc1c842358b,Cloud-OpsBench,boutique,A
+cc229341ec6,Cloud-OpsBench,boutique,A
+cc278787cca,RCA100,OpenTelemetryDemo,A
+cc27a9bbafd,Cloud-OpsBench,trainticket,A
+cc2b8e3558a,Cloud-OpsBench,boutique,A
+cc2cbde8b15,Cloud-OpsBench,boutique,B
+cc35a016802,Cloud-OpsBench,boutique,A
+cc37ca2f261,RCAEval,Sock Shop,A
+cc381347328,Cloud-OpsBench,boutique,A
+cc3eafa0014,Cloud-OpsBench,boutique,A
+cc43018d91d,Cloud-OpsBench,boutique,A
+cc459a33e87,Cloud-OpsBench,boutique,B
+cc49ca6c347,Cloud-OpsBench,boutique,A
+cc597d45148,RCA100,OpenTelemetryDemo,A
+cc5ccffee64,RCAEval,Sock Shop,A
+cc5e3946ef7,Cloud-OpsBench,boutique,A
+cc62caae4a6,Cloud-OpsBench,boutique,A
+cc63e56ee80,Cloud-OpsBench,boutique,A
+cc656564093,Cloud-OpsBench,trainticket,A
+cc69acfa577,Cloud-OpsBench,boutique,A
+cc8c46a2577,Cloud-OpsBench,trainticket,A
+cc8d4627cc4,Cloud-OpsBench,boutique,A
+cc8d7ef43ad,RCAEval,Train Ticket,A
+cc8ead3656e,RCAEval,Sock Shop,A
+cc921c4591c,Cloud-OpsBench,trainticket,A
+cc93164c1bd,Cloud-OpsBench,boutique,A
+cc98860684a,AIOps2025,HipsterShop,A
+cca53578cb0,Cloud-OpsBench,trainticket,A
+cca572cb1e3,Cloud-OpsBench,boutique,A
+cca586bddab,Cloud-OpsBench,boutique,A
+cca7bef56ef,AIOps2025,HipsterShop,A
+ccaa40a481e,AIOps2025,HipsterShop,B
+ccab5c78d80,Cloud-OpsBench,boutique,A
+ccb29f5ee2c,AIOps2025,HipsterShop,B
+ccb30d5d6f9,Cloud-OpsBench,trainticket,A
+ccb83a44dcd,Cloud-OpsBench,boutique,A
+ccc4fbf78dd,Cloud-OpsBench,boutique,A
+ccc56adae10,Cloud-OpsBench,boutique,A
+ccc790fd6f3,Cloud-OpsBench,boutique,A
+ccd486894ff,Cloud-OpsBench,trainticket,A
+ccd7e977924,Cloud-OpsBench,trainticket,A
+ccdc597ecef,RCAEval,Online Boutique,A
+cce382724ca,OpenRCA,Bank,A
+cce97f74f9e,Cloud-OpsBench,trainticket,A
+cceae387055,Cloud-OpsBench,boutique,A
+cceb2b6c5b1,Cloud-OpsBench,boutique,A
+ccee57c106f,RCAEval,Sock Shop,A
+ccf57c51c3f,Cloud-OpsBench,boutique,B
+ccf6407b1b6,RCA100,OpenTelemetryDemo,A
+ccf7e6c0f4f,Cloud-OpsBench,trainticket,A
+ccfd6b693dd,AIOps2025,HipsterShop,B
+cd0bbc76c23,Cloud-OpsBench,boutique,A
+cd1028fe783,Cloud-OpsBench,trainticket,A
+cd1512134be,AIOps2025,HipsterShop,A
+cd17d3feb9b,Cloud-OpsBench,boutique,A
+cd19456ed01,Cloud-OpsBench,boutique,B
+cd2a806b7c7,Cloud-OpsBench,boutique,A
+cd2d03910a4,RCA100,OpenTelemetryDemo,A
+cd3c7a4b23c,Cloud-OpsBench,trainticket,A
+cd3fa77037c,Cloud-OpsBench,trainticket,A
+cd3fb02c7a5,Cloud-OpsBench,trainticket,A
+cd435404b51,Cloud-OpsBench,boutique,A
+cd4efab568d,Cloud-OpsBench,boutique,B
+cd59c5a5e53,Cloud-OpsBench,trainticket,A
+cd5bfaf3c86,Cloud-OpsBench,boutique,A
+cd5cb71e82d,Cloud-OpsBench,boutique,A
+cd65ab31d54,RCA100,OpenTelemetryDemo,A
+cd68d807091,Cloud-OpsBench,boutique,A
+cd6ce3fc083,Cloud-OpsBench,boutique,A
+cd7b6558460,Cloud-OpsBench,trainticket,A
+cd80c84f142,Cloud-OpsBench,trainticket,A
+cd8405d4601,Cloud-OpsBench,trainticket,A
+cd8afa46cf1,Cloud-OpsBench,boutique,A
+cd920c13ff9,Cloud-OpsBench,boutique,A
+cd9eafe298e,Cloud-OpsBench,trainticket,A
+cda2c90bb00,Cloud-OpsBench,boutique,A
+cda37618b93,Cloud-OpsBench,trainticket,A
+cdacd42761c,Cloud-OpsBench,boutique,A
+cdb052eefb6,Cloud-OpsBench,boutique,A
+cdb4b21b94c,Cloud-OpsBench,trainticket,A
+cdb5a136140,AIOps2025,HipsterShop,B
+cdbbcdf34a0,Cloud-OpsBench,trainticket,A
+cdbf392da04,RCAEval,Online Boutique,A
+cdc59b65a8c,Cloud-OpsBench,trainticket,A
+cdc9ff72b9b,Cloud-OpsBench,boutique,A
+cdceb162954,Cloud-OpsBench,boutique,A
+cdcf03a8f07,Cloud-OpsBench,boutique,A
+cdd02db3400,Cloud-OpsBench,boutique,A
+cdd631cc6fb,RCA100,OpenTelemetryDemo,A
+cdd70c7d243,RCAEval,Train Ticket,A
+cde099cd836,Cloud-OpsBench,boutique,A
+cde527e4f49,AIOps2025,HipsterShop,A
+cde70792aa7,RCA100,OpenTelemetryDemo,A
+cdeb49ea8c6,Cloud-OpsBench,boutique,B
+cdf5f753809,Cloud-OpsBench,boutique,A
+cdf9261f359,RCAEval,Online Boutique,A
+cdfc598a4da,RCA100,OpenTelemetryDemo,A
+ce002141b19,OpenRCA,Market-cloudbed-2,A
+ce0576c84ce,Cloud-OpsBench,boutique,A
+ce06223191e,Cloud-OpsBench,boutique,B
+ce082075ef1,AIOps2025,HipsterShop,A
+ce08b786a37,Cloud-OpsBench,trainticket,A
+ce0dfbcd3b3,Cloud-OpsBench,boutique,A
+ce0fb695668,RCAEval,Train Ticket,A
+ce1a25041cf,Cloud-OpsBench,boutique,A
+ce1bef5a088,AIOps2025,HipsterShop,A
+ce2a79c92d5,Cloud-OpsBench,trainticket,A
+ce2c94c1e07,Cloud-OpsBench,boutique,A
+ce30e0a16ef,Cloud-OpsBench,trainticket,A
+ce30f61d7a5,Cloud-OpsBench,boutique,A
+ce31dd79e8b,Cloud-OpsBench,trainticket,A
+ce3f814267f,Cloud-OpsBench,boutique,A
+ce46accb292,Cloud-OpsBench,boutique,A
+ce4b582b5b1,AIOps2025,HipsterShop,A
+ce4bfb505a3,Cloud-OpsBench,boutique,A
+ce4de749217,Cloud-OpsBench,boutique,A
+ce4e34f25cd,Cloud-OpsBench,boutique,A
+ce54d28e4f2,OpenRCA,Bank,A
+ce5d90ab27a,Cloud-OpsBench,boutique,A
+ce619ee8091,RCA100,OpenTelemetryDemo,A
+ce68c495fe2,Cloud-OpsBench,boutique,A
+ce732b23fde,Cloud-OpsBench,boutique,A
+ce7b7818fc0,AIOps2025,HipsterShop,B
+ce7dcb48a87,Cloud-OpsBench,boutique,A
+ce804c2799b,Cloud-OpsBench,boutique,A
+ce80c476019,Cloud-OpsBench,boutique,A
+ce831f85ecc,Cloud-OpsBench,trainticket,A
+ce834ee5edc,Cloud-OpsBench,boutique,B
+ce8721d79e9,Cloud-OpsBench,boutique,A
+ce890c74d5f,Cloud-OpsBench,trainticket,A
+ce8b954424c,AIOps2025,HipsterShop,A
+ce931fbb51a,Cloud-OpsBench,boutique,A
+ce94edac8da,RCAEval,Sock Shop,A
+ce9587a20b9,Cloud-OpsBench,boutique,A
+ce963b4b9ca,Cloud-OpsBench,boutique,A
+ce9ba01c256,Cloud-OpsBench,boutique,A
+ce9cb66c72e,Cloud-OpsBench,boutique,A
+ceaaf7ab5e2,RCAEval,Sock Shop,A
+ceab668a123,Cloud-OpsBench,trainticket,A
+ceaec0a77de,AIOps2025,HipsterShop,A
+ceb46775904,RCA100,OpenTelemetryDemo,A
+ceb65bb7672,RCAEval,Sock Shop,A
+cebf05c9661,Cloud-OpsBench,boutique,A
+cebf1a14cfa,AIOps2025,HipsterShop,B
+cec45dfb27e,OpenRCA,Bank,A
+cec9cb57bb6,Cloud-OpsBench,boutique,A
+cecf1db5dae,RCAEval,Train Ticket,A
+cecfa870696,Cloud-OpsBench,boutique,A
+ced16f28220,Cloud-OpsBench,boutique,A
+ced5cb58a9d,Cloud-OpsBench,boutique,B
+ced6962b5cb,RCA100,OpenTelemetryDemo,B
+cedd5e147a2,Cloud-OpsBench,boutique,A
+cede46652f0,Cloud-OpsBench,boutique,A
+cee0b6a7ea2,Cloud-OpsBench,boutique,A
+cee1872b410,RCA100,OpenTelemetryDemo,A
+cee2dca5b2e,Cloud-OpsBench,trainticket,A
+ceea7de847c,Cloud-OpsBench,boutique,A
+ceeb186ae56,Cloud-OpsBench,boutique,A
+ceeb2a83f8e,RCA100,OpenTelemetryDemo,A
+cef118506a5,Cloud-OpsBench,boutique,A
+ceff6840016,AIOps2025,HipsterShop,A
+cf039bcaabf,RCA100,OpenTelemetryDemo,B
+cf05c61fd6c,Cloud-OpsBench,boutique,A
+cf0cd2c9286,Cloud-OpsBench,trainticket,A
+cf0cd5b80d5,Cloud-OpsBench,trainticket,A
+cf0f22f960f,Cloud-OpsBench,boutique,A
+cf0fd0fc5de,Cloud-OpsBench,boutique,B
+cf1cf0b8e74,Cloud-OpsBench,trainticket,A
+cf1d3c1442e,RCAEval,Train Ticket,A
+cf25bae6b90,RCA100,OpenTelemetryDemo,A
+cf26003befe,Cloud-OpsBench,boutique,A
+cf2ab7a2da3,OpenRCA,Market-cloudbed-2,A
+cf356099e8a,RCAEval,Online Boutique,A
+cf3c6a24712,AIOps2025,HipsterShop,A
+cf3f4a5f1a2,Cloud-OpsBench,boutique,B
+cf486023bfe,Cloud-OpsBench,boutique,A
+cf4ca786992,Cloud-OpsBench,boutique,A
+cf54254a214,AIOps2025,HipsterShop,A
+cf543164b30,Cloud-OpsBench,boutique,B
+cf5856de521,Cloud-OpsBench,trainticket,A
+cf59219386f,RCA100,OpenTelemetryDemo,A
+cf5ba78dd85,Cloud-OpsBench,boutique,A
+cf5cc40fef3,AIOps2025,HipsterShop,B
+cf5cdecfc71,Cloud-OpsBench,trainticket,A
+cf61b2f0723,Cloud-OpsBench,boutique,A
+cf654ed87e9,AIOps2025,HipsterShop,B
+cf6e60ccd46,RCA100,OpenTelemetryDemo,A
+cf718cefd56,AIOps2025,HipsterShop,A
+cf742ced2d0,RCAEval,Online Boutique,B
+cf75ca13c58,RCA100,OpenTelemetryDemo,B
+cf7feee4b03,Cloud-OpsBench,boutique,A
+cf81177fc28,Cloud-OpsBench,boutique,A
+cf821431fa4,Cloud-OpsBench,boutique,A
+cf861966faf,Cloud-OpsBench,boutique,A
+cf8fa85bb81,Cloud-OpsBench,trainticket,A
+cf9328c3638,RCAEval,Online Boutique,A
+cf96c1e8352,RCAEval,Online Boutique,A
+cfa1da17e12,Cloud-OpsBench,boutique,B
+cfa1f33e175,AIOps2025,HipsterShop,A
+cfa4f32c5b3,Cloud-OpsBench,trainticket,A
+cfaee0dc097,Cloud-OpsBench,boutique,A
+cfb0762d979,Cloud-OpsBench,boutique,A
+cfb1a3bdb06,Cloud-OpsBench,boutique,A
+cfb25828209,Cloud-OpsBench,boutique,B
+cfc3eab55f1,AIOps2025,HipsterShop,A
+cfc4326ec3b,Cloud-OpsBench,boutique,A
+cfc9052012c,RCAEval,Online Boutique,A
+cfce1dcf1ae,Cloud-OpsBench,boutique,A
+cfd12f9df7a,RCAEval,Sock Shop,A
+cfd31e41d3b,AIOps2025,HipsterShop,A
+cfdc4aa73b9,Cloud-OpsBench,trainticket,A
+cfddbc8b398,RCA100,OpenTelemetryDemo,A
+cfde027d74f,RCAEval,Online Boutique,A
+cfe11d7f55d,Cloud-OpsBench,boutique,A
+cfe30409cc3,AIOps2025,HipsterShop,A
+cfe3066e836,Cloud-OpsBench,trainticket,A
+cfe60f4e656,Cloud-OpsBench,boutique,A
+cfe8719d4bd,RCAEval,Online Boutique,A
+cfef121f462,Cloud-OpsBench,boutique,A
+cff239a5248,Cloud-OpsBench,boutique,A
+cff2c467d99,RCAEval,Sock Shop,A
+cff55f14b2f,Cloud-OpsBench,boutique,A
+cffc0c325a7,Cloud-OpsBench,boutique,A
+cffdf7f9e3f,Cloud-OpsBench,trainticket,A
